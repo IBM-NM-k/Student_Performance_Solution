@@ -1,0 +1,130 @@
+{
+    "cleaning_log": {
+        "rows_before": 510,
+        "duplicates_removed": 0,
+        "study_hours_outliers": 8,
+        "study_hours_bounds": [
+            -1.3,
+            27.5
+        ],
+        "statistics_outliers": 8,
+        "statistics_bounds": [
+            20.38,
+            91.38
+        ],
+        "rows_after": 510
+    },
+    "average_statistics": {
+        "mean": 60.08282352941176,
+        "median": 59.8,
+        "mode": 58.0,
+        "variance": 93.87060262105628,
+        "std": 9.688684256443507,
+        "p25": 53.25,
+        "p50": 59.8,
+        "p75": 67.15,
+        "p90": 73.0
+    },
+    "correlation": {
+        "Study_Hours_Per_Week": {
+            "Study_Hours_Per_Week": 1.0,
+            "Attendance_Pct": 0.057,
+            "Average": 0.796
+        },
+        "Attendance_Pct": {
+            "Study_Hours_Per_Week": 0.057,
+            "Attendance_Pct": 1.0,
+            "Average": 0.42
+        },
+        "Average": {
+            "Study_Hours_Per_Week": 0.796,
+            "Attendance_Pct": 0.42,
+            "Average": 1.0
+        }
+    },
+    "covariance": {
+        "Study_Hours_Per_Week": {
+            "Study_Hours_Per_Week": 23.841,
+            "Attendance_Pct": 2.921,
+            "Average": 37.662
+        },
+        "Attendance_Pct": {
+            "Study_Hours_Per_Week": 2.921,
+            "Attendance_Pct": 111.068,
+            "Average": 42.902
+        },
+        "Average": {
+            "Study_Hours_Per_Week": 37.662,
+            "Attendance_Pct": 42.902,
+            "Average": 93.871
+        }
+    },
+    "department_average": {
+        "Mechanical": 61.77,
+        "ECE": 61.64,
+        "CS": 59.26,
+        "IT": 59.26,
+        "Commerce": 59.21
+    },
+    "numpy": {
+        "shape": [
+            510,
+            5
+        ],
+        "ndim": 2,
+        "subject_means": {
+            "Math": 57.25,
+            "Python": 62.74,
+            "Statistics": 55.42,
+            "DBMS": 60.88,
+            "English": 64.12
+        }
+    },
+    "insights": {
+        "attendance_corr": 0.42,
+        "study_corr": 0.796,
+        "dept_means": {
+            "Mechanical": 61.77,
+            "ECE": 61.64,
+            "CS": 59.26,
+            "IT": 59.26,
+            "Commerce": 59.21
+        },
+        "subject_means": {
+            "Statistics": 55.42,
+            "Math": 57.25,
+            "DBMS": 60.88,
+            "Python": 62.74,
+            "English": 64.12
+        },
+        "internet_means": {
+            "No": 57.13,
+            "Yes": 60.72
+        },
+        "at_risk_count": 50,
+        "at_risk_pct": 9.8,
+        "low_avg": 8,
+        "low_att": 47,
+        "pass_pct": 77.5,
+        "grade_counts": {
+            "C": 192,
+            "D": 146,
+            "B": 132,
+            "A": 30,
+            "F": 8,
+            "A+": 2
+        },
+        "low_att_avg": 53.42,
+        "high_att_avg": 64.69
+    },
+    "missing_before": {
+        "Gender": 8,
+        "Attendance_Pct": 20,
+        "Study_Hours_Per_Week": 15,
+        "Parental_Education": 18,
+        "Math": 15,
+        "Python": 12,
+        "English": 10
+    },
+    "missing_after": {}
+}

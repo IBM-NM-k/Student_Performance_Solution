@@ -1,0 +1,511 @@
+Student_ID,Name,Gender,Department,Section,Attendance_Pct,Study_Hours_Per_Week,Internet_Access,Parental_Education,Extracurricular,Math,Python,Statistics,DBMS,English,Exam_Date
+S1017,Divya Murugan,Female,CS,C,61.1,24.5,Yes,Postgraduate,Sports,70,63,75,75,79,12-11-2025
+S1018,Meena Nathan,Female,ECE,B,89.7,12.7,Yes,Graduate,Sports,63,55,52,54,75,07-11-2025
+S1019,Rahul Selvam,Male,CS,B,72.2,14.3,No,Primary,None,66,72,48,58,81,10-11-2025
+S1020,Suresh Pillai,Male,IT,C,100,6,Yes,Primary,None,67,44,43,55,63,06-11-2025
+S1021,Janani Krishnan,Female,CS,B,77.2,5.9,No,High School,Sports,53,39,42,43,43,05-11-2025
+S1022,Deepa Kumar,Female,CS,A,84,8.7,Yes,High School,Coding Club,56,55,51,40,59,06-11-2025
+S1023,Karthik Iyer,Male,IT,C,,2.3,Yes,High School,Music,38,47,37,45,53,09-11-2025
+S1024,Harish Kumar,Male,Commerce,A,79.7,15,Yes,High School,Music,54,,49,59,74,03-11-2025
+S1025,Priya Krishnan,Female,Mechanical,B,74.8,12.5,Yes,Graduate,Coding Club,64,56,41,60,70,08-11-2025
+S1026,Meena Raman,Female,IT,C,80.6,,Yes,Primary,Sports,52,48,58,57,46,09-11-2025
+S1027,Lakshmi Babu,FEMALE,IT,A,75.6,18.7,Yes,High School,Sports,66,64,74,59,71,14-11-2025
+S1028,Divya Pillai,Female,Mechanical,C,80.3,14.2,Yes,High School,NSS,,77,56,53,58,05-11-2025
+S1029,Rahul Raman,Male,ECE,B,74.3,8.2,Yes,Graduate,None,42,42,57,54,43,03-11-2025
+S1030,Gokul Kumar,Male,Commerce,B,87.4,7.4,Yes,Graduate,Sports,54,75,51,46,44,06-11-2025
+S1031,Janani Pillai,Female,IT,A,74.9,15.2,No,Graduate,Sports,41,60,41,60,74,10-11-2025
+S1032,Meena Pillai,Female,IT,C,95.8,6.8,Yes,Graduate,Sports,46,63,61,76,59,08-11-2025
+S1033,Priya Sundaram,Female,ECE,B,77.5,16.7,Yes,Graduate,None,59,47,62,62,63,11-11-2025
+S1034,Dinesh Murugan,Male,Commerce,A,72,13.3,Yes,Primary,NSS,64,62,73,44,60,12-11-2025
+S1035,Dinesh Pillai,Male,CS,C,80.5,10.5,Yes,Graduate,Coding Club,59,78,50,51,59,10-11-2025
+S1036,Anitha Raj,Female,IT,A,66.3,6,Yes,Postgraduate,Coding Club,41,37,26,53,37,12-11-2025
+S1037,Suresh Pillai,Male,CS,C,79.7,7.9,Yes,High School,Sports,43,58,34,61,54,08-11-2025
+S1038,Sowmya Iyer,Female,Commerce,A,64.9,13,No,Graduate,Coding Club,60,52,50,47,48,12-11-2025
+S1039,Sanjay Sundaram,Male,CS,B,91.9,13,No,,Music,64,77,62,58,74,12-11-2025
+S1040,Sowmya Iyer,Female,Commerce,C,78.2,16.3,Yes,Graduate,NSS,80,66,59,77,63,09-11-2025
+S1041,Praveen Nathan,Male,Commerce,A,84.5,10,Yes,High School,Sports,65,66,56,61,65,03-11-2025
+S1042,Sanjay Nathan,Male,ECE,A,92.9,12.1,No,Graduate,None,63,48,47,66,66,04-11-2025
+S1043,Deepa Raman,Female,CS,C,70,7.1,Yes,Primary,None,44,51,51,49,78,04-11-2025
+S1044,Kavya Raj,Female,ECE,C,90.9,13.4,No,Postgraduate,Coding Club,58,41,66,78,73,11-11-2025
+S1045,Kavya Pillai,Female,IT,C,72.3,,Yes,Graduate,None,44,43,49,68,59,13-11-2025
+S1046,Rahul Murugan,Male,IT,A,76.6,14.6,No,Graduate,Sports,38,58,49,69,57,06-11-2025
+S1047,Meena Sundaram,Female,CS,C,68.3,8.5,Yes,Postgraduate,Coding Club,50,60,44,34,51,09-11-2025
+S1048,Keerthi Raman,Female,IT,C,59.4,21.3,No,High School,None,53,66,52,74,68,09-11-2025
+S1049,Swetha Raman,Female,Mechanical,B,71.1,15,Yes,Graduate,Coding Club,46,61,41,63,60,09-11-2025
+S1050,Sowmya Raj,Female,ECE,C,64.1,12.9,Yes,High School,None,57,,50,57,62,07-11-2025
+S1051,Dinesh Raj,Male,IT,B,82.1,14.4,Yes,High School,Sports,53,70,59,63,47,06-11-2025
+S1052,Priya Krishnan,Female,IT,B,77.6,8.2,Yes,High School,None,42,57,38,60,66,13-11-2025
+S1053,Arun Raman,Male,Commerce,B,82.8,8.3,No,Graduate,Sports,40,44,20,39,59,07-11-2025
+S1054,Karthik Krishnan,Male,Commerce,C,87.2,11.3,Yes,High School,Sports,61,67,56,68,55,03-11-2025
+S1055,Deepa Iyer,Female,Mechanical,C,58.2,8.5,Yes,,Sports,47,43,34,46,56,04-11-2025
+S1056,Kavya Iyer,Female,CS,B,100,17.7,Yes,Graduate,Music,84,65,56,91,68,08-11-2025
+S1057,Keerthi Raj,Female,IT,A,78.7,11.5,Yes,High School,None,55,65,57,66,57,12-11-2025
+S1058,Anitha Raman,Female,Commerce,B,83.3,12.9,Yes,Graduate,Coding Club,71,,61,66,57,03-11-2025
+S1059,Janani Babu,Female,CS,B,76.6,12.7,Yes,High School,Sports,33,73,58,45,84,08-11-2025
+S1060,Kavya Murugan,Female,ECE,B,97.6,16.5,Yes,Postgraduate,Sports,86,65,61,73,78,04-11-2025
+S1061,Naveen Raj,Male,IT,A,67.1,3.8,Yes,Graduate,Sports,57,39,33,40,43,07-11-2025
+S1062,Suresh Selvam,Male,CS,C,80.7,10.8,Yes,Postgraduate,None,48,63,63,59,62,07-11-2025
+S1063,Nandhini Iyer,Female,CS,B,74.4,13.8,Yes,Graduate,None,53,66,60,55,62,06-11-2025
+S1064,Manoj Pillai,Male,CS,C,73.9,20.6,Yes,Primary,Sports,75,77,59,62,64,07-11-2025
+S1065,Rahul Sundaram,Male,CS,B,77.3,17.3,Yes,Primary,None,60,69,57,79,79,03-11-2025
+S1066,Nandhini Devi,Female,CS,A,95.9,12.1,Yes,Graduate,Coding Club,65,69,50,82,73,09-11-2025
+S1067,Praveen Selvam,male,ECE,C,88.3,13.3,No,High School,Coding Club,76,55,53,56,72,10-11-2025
+S1068,Deepa Devi,Female,Mechanical,A,79.6,14.8,No,High School,Music,,76,37,60,47,12-11-2025
+S1069,Naveen Krishnan,male,ECE,A,67.9,13.8,Yes,Graduate,NSS,46,54,59,71,60,04-11-2025
+S1070,Gokul Iyer,Male,Commerce,B,90.8,4.7,Yes,Postgraduate,Music,33,56,51,44,46,13-11-2025
+S1071,Harish Selvam,Male,Mechanical,B,77.9,10.9,Yes,High School,None,59,45,63,55,48,04-11-2025
+S1072,Manoj Pillai,Male,IT,B,85.3,4,Yes,High School,None,37,59,31,57,55,08-11-2025
+S1073,Dinesh Sundaram,Male,ECE,A,76.6,11.2,Yes,Graduate,None,63,52,69,49,46,09-11-2025
+S1074,Swetha Selvam,Female,CS,C,88.6,23,No,High School,Coding Club,73,83,87,88,69,08-11-2025
+S1075,Suresh Sundaram,Male,ECE,C,95.7,8.7,Yes,High School,Music,66,56,62,82,,14-11-2025
+S1076,Priya Nathan,Female,IT,B,89.7,15.6,No,High School,Music,68,75,61,60,67,04-11-2025
+S1077,Karthik Murugan,Male,Commerce,A,52.7,9.6,Yes,Graduate,Sports,36,37,31,51,60,03-11-2025
+S1078,Kavya Devi,Female,ECE,C,94.9,4.4,Yes,Primary,Sports,56,59,63,59,60,03-11-2025
+S1079,Dinesh Iyer,Male,ECE,A,83.8,15.9,No,Graduate,NSS,54,91,52,64,64,03-11-2025
+S1080,Dinesh Sundaram,Male,IT,A,88.3,2.6,No,High School,Coding Club,34,48,30,41,38,10-11-2025
+S1081,Harish Raman,Male,IT,A,70.4,13.6,Yes,High School,Coding Club,59,53,54,33,70,13-11-2025
+S1082,Karthik Selvam,Male,CS,A,82.3,25.9,Yes,Graduate,None,83,77,56,84,94,05-11-2025
+S1083,Gokul Devi,Male,CS,B,77,19.4,Yes,,None,74,76,88,64,67,04-11-2025
+S1084,Karthik Sundaram,Male,CS,A,74.3,11.2,Yes,Graduate,Music,58,69,53,46,73,09-11-2025
+S1085,Manoj Raj,Male,IT,A,99.9,16.7,Yes,Graduate,Coding Club,86,85,41,70,77,04-11-2025
+S1086,Arun Selvam,Male,ECE,B,87.9,18.2,No,High School,NSS,86,79,68,62,78,05-11-2025
+S1087,Kavya Kumar,Female,Mechanical,A,90.6,12.9,Yes,Graduate,None,47,39,50,65,80,08-11-2025
+S1088,Manoj Raj,Male,CS,B,82.9,15.7,Yes,High School,NSS,,74,62,71,80,03-11-2025
+S1089,Vignesh Raman,Male,ECE,C,92.8,21.4,Yes,Primary,None,72,82,66,74,95,03-11-2025
+S1090,Lakshmi Raj,Female,IT,A,77.5,17.6,Yes,High School,None,64,56,63,67,76,04-11-2025
+S1091,Divya Raman,Female,Mechanical,C,82,9.9,Yes,High School,None,46,69,47,55,50,03-11-2025
+S1092,Kavya Iyer,Female,IT,B,75,16.9,Yes,Graduate,NSS,60,71,53,86,59,09-11-2025
+S1093,Gokul Devi,Male,IT,B,80.9,4.1,Yes,,None,60,56,48,57,76,11-11-2025
+S1094,Anitha Krishnan,Female,Mechanical,C,87.2,20,Yes,High School,Coding Club,82,81,65,66,80,07-11-2025
+S1095,Deepa Murugan,Female,IT,C,60,10.8,Yes,Graduate,Coding Club,48,53,61,37,50,13-11-2025
+S1096,Lakshmi Kumar,Female,ECE,B,84,14.5,Yes,Graduate,Coding Club,54,59,45,60,72,14-11-2025
+S1097,Karthik Murugan,Male,ECE,B,80.6,17.2,Yes,High School,None,83,64,55,60,66,05-11-2025
+S1098,Naveen Selvam,Male,Mechanical,C,83.5,17,Yes,Primary,NSS,46,64,66,63,68,13-11-2025
+S1099,Priya Raman,Female,CS,C,92.1,1,Yes,Primary,Sports,42,54,38,40,55,05-11-2025
+S1100,Nandhini Kumar,Female,ECE,C,100,15.1,Yes,High School,None,74,74,64,81,71,10-11-2025
+S1101,Nandhini Raj,Female,CS,C,88.1,13.2,Yes,Graduate,None,65,74,42,63,74,07-11-2025
+S1102,Janani Raj,Female,Mechanical,A,58.4,15.7,Yes,Graduate,NSS,48,60,63,61,59,11-11-2025
+S1103,Lakshmi Krishnan,FEMALE,Commerce,B,,19.1,Yes,High School,Sports,80,,75,68,88,13-11-2025
+S1104,Lakshmi Kumar,Female,Mechanical,B,76.4,12.4,Yes,Primary,NSS,48,34,32,71,68,08-11-2025
+S1105,Dinesh Devi,Male,ECE,A,70.6,17.7,Yes,High School,NSS,54,75,63,61,70,13-11-2025
+S1106,Vignesh Nathan,Male,IT,B,51,13.1,No,High School,Coding Club,37,48,51,41,48,06-11-2025
+S1107,Vignesh Selvam,Male,CS,A,98.9,14.7,Yes,Graduate,Coding Club,53,74,55,78,79,12-11-2025
+S1108,Karthik Raj,Male,Commerce,A,69.3,13.4,Yes,Postgraduate,NSS,68,50,50,60,72,04-11-2025
+S1109,Divya Krishnan,Female,CS,A,81.2,15.9,Yes,Primary,Music,71,72,58,68,66,14-11-2025
+S1110,Lakshmi Babu,Female,CS,C,83.1,5.7,Yes,Graduate,NSS,52,58,62,60,62,10-11-2025
+S1111,Sowmya Krishnan,Female,CS,C,85.2,22.5,Yes,Primary,None,90,83,82,87,,04-11-2025
+S1112,Anitha Krishnan,Female,CS,C,87.4,9.6,Yes,High School,NSS,68,54,61,73,76,04-11-2025
+S1113,Suresh Raman,Male,CS,B,77.6,10,Yes,Graduate,None,48,59,57,52,52,13-11-2025
+S1114,Manoj Murugan,Male,ECE,B,80.5,9.3,Yes,Graduate,Sports,46,56,51,60,73,03-11-2025
+S1115,Manoj Krishnan,Male,CS,B,53.9,2.9,No,High School,None,30,45,28,34,54,06-11-2025
+S1116,Meena Krishnan,Female,CS,B,90.8,24,Yes,Graduate,Music,78,90,90,84,87,06-11-2025
+S1117,Dinesh Iyer,Male,IT,C,73.9,23,Yes,,None,69,81,81,62,79,12-11-2025
+S1118,Harish Iyer,Male,CS,C,71.2,15.2,Yes,Graduate,Music,57,53,57,49,74,10-11-2025
+S1119,Harish Pillai,Male,ECE,C,91.5,22.5,Yes,Primary,None,82,83,73,63,82,04-11-2025
+S1120,Divya Pillai,Female,IT,A,67.2,16.4,No,Graduate,None,61,79,61,61,62,04-11-2025
+S1121,Manoj Raj,Male,CS,A,86.7,6.2,Yes,Graduate,NSS,55,67,33,38,62,10-11-2025
+S1122,Rahul Selvam,Male,Commerce,C,85.8,13.9,Yes,Primary,None,58,71,41,55,72,04-11-2025
+S1123,Anitha Murugan,Female,CS,C,49.1,12.5,Yes,,Coding Club,40,63,34,46,54,13-11-2025
+S1124,Gokul Devi,Male,Mechanical,C,79.4,14.1,Yes,Graduate,Sports,53,55,41,67,60,03-11-2025
+S1125,Keerthi Nathan,Female,IT,A,86.3,10.8,Yes,Primary,None,57,62,59,65,64,06-11-2025
+S1126,Gokul Sundaram,Male,ECE,C,80,14.5,Yes,,None,53,65,66,69,77,08-11-2025
+S1127,Nandhini Iyer,Female,CS,A,87.5,10.2,Yes,Primary,None,,69,48,63,45,08-11-2025
+S1128,Kavya Selvam,Female,CS,B,86.1,19.1,No,Postgraduate,None,63,67,81,74,94,13-11-2025
+S1129,Rahul Kumar,Male,ECE,B,81.3,13.2,Yes,Graduate,None,50,70,37,66,58,04-11-2025
+S1130,Karthik Raj,Male,ECE,B,85.7,,Yes,Graduate,None,54,75,52,55,76,08-11-2025
+S1131,Anitha Sundaram,Female,IT,B,61,8.7,No,High School,Sports,45,41,44,49,53,06-11-2025
+S1132,Lakshmi Sundaram,,ECE,B,71.3,13.5,Yes,Graduate,NSS,53,76,38,50,67,11-11-2025
+S1133,Meena Devi,Female,Commerce,A,91.9,15.2,Yes,Graduate,NSS,55,83,45,71,78,04-11-2025
+S1134,Lakshmi Pillai,FEMALE,Mechanical,A,77.4,11.5,Yes,Postgraduate,None,42,54,54,60,58,10-11-2025
+S1135,Keerthi Pillai,Female,IT,A,69.7,12.1,Yes,Graduate,None,69,47,55,46,71,03-11-2025
+S1136,Divya Babu,Female,CS,B,68.5,1,Yes,Primary,None,22,43,52,50,47,05-11-2025
+S1137,Harish Raj,Male,CS,C,67.9,7.9,Yes,Postgraduate,Sports,45,70,46,64,51,04-11-2025
+S1138,Manoj Iyer,Male,Mechanical,A,94,14.2,Yes,Graduate,Coding Club,53,72,71,78,75,10-11-2025
+S1139,Naveen Devi,Male,Commerce,C,81.1,13.1,Yes,Postgraduate,None,63,80,57,60,65,06-11-2025
+S1140,Suresh Sundaram,Male,Mechanical,C,90.1,18.9,Yes,High School,None,69,94,59,71,77,08-11-2025
+S1141,Priya Raj,Female,Commerce,B,83.1,4.3,No,Postgraduate,None,40,48,42,40,61,13-11-2025
+S1142,Naveen Raj,Male,Commerce,A,87.7,20,Yes,High School,NSS,81,73,74,78,85,10-11-2025
+S1143,Keerthi Raman,Female,IT,C,77.3,10.8,No,High School,NSS,56,58,47,55,52,03-11-2025
+S1144,Swetha Raj,Female,ECE,A,77.3,14.5,No,High School,None,59,67,72,49,61,06-11-2025
+S1145,Harish Babu,Male,CS,A,81.8,15.1,No,Graduate,None,,60,62,68,61,04-11-2025
+S1146,Praveen Nathan,Male,Mechanical,B,77.7,19.1,Yes,Graduate,Music,61,70,69,69,64,04-11-2025
+S1147,Sowmya Sundaram,Female,Mechanical,C,70.9,17.1,Yes,High School,Sports,65,59,54,62,82,12-11-2025
+S1148,Janani Krishnan,Female,ECE,C,78.8,10.4,Yes,High School,Coding Club,60,66,62,64,56,06-11-2025
+S1149,Gokul Nathan,Male,CS,A,56.2,18.3,Yes,High School,Coding Club,57,82,65,54,66,04-11-2025
+S1150,Rahul Raj,Male,CS,A,,2.3,Yes,Primary,Coding Club,44,38,31,49,69,05-11-2025
+S1151,Lakshmi Raj,Female,IT,C,81.5,16.8,Yes,Primary,None,68,68,70,71,58,10-11-2025
+S1152,Manoj Raj,Male,Commerce,A,65.4,12.9,Yes,Graduate,NSS,64,57,65,61,56,06-11-2025
+S1153,Lakshmi Nathan,Female,CS,A,71.9,17.9,Yes,High School,Sports,75,73,75,51,77,09-11-2025
+S1154,Anitha Pillai,Female,CS,A,79,6.7,Yes,Graduate,None,67,45,53,42,52,04-11-2025
+S1155,Praveen Nathan,Male,CS,C,77.3,21.1,Yes,Graduate,None,61,83,68,56,79,05-11-2025
+S1156,Rahul Selvam,Male,Commerce,C,85.8,13.9,Yes,Primary,None,58,71,41,55,72,04-11-2025
+S1157,Naveen Murugan,Male,IT,B,72.5,4.4,Yes,Graduate,Sports,44,57,19,59,57,03-11-2025
+S1158,Arun Kumar,Male,Mechanical,A,,19.1,Yes,Primary,Sports,61,85,68,69,84,13-11-2025
+S1159,Kavya Iyer,Female,CS,C,,,No,High School,None,67,58,59,64,73,12-11-2025
+S1160,Keerthi Raman,Female,ECE,C,69.2,8.9,No,Primary,Coding Club,48,54,64,33,45,07-11-2025
+S1161,Divya Sundaram,Female,CS,C,78.6,11.5,Yes,Primary,Sports,49,57,53,52,63,03-11-2025
+S1162,Janani Sundaram,Female,CS,A,79.2,5.1,Yes,Graduate,None,40,58,36,57,40,12-11-2025
+S1163,Kavya Kumar,Female,Mechanical,B,70.9,22,Yes,Graduate,NSS,65,86,79,87,66,09-11-2025
+S1164,Naveen Sundaram,Male,ECE,B,61.3,1,Yes,High School,Sports,12,34,39,45,40,09-11-2025
+S1165,Manoj Pillai,Male,Mechanical,B,69.1,70,Yes,Postgraduate,Coding Club,35,53,46,49,45,14-11-2025
+S1166,Keerthi Krishnan,Female,ECE,B,71.9,9.1,Yes,Primary,Coding Club,57,64,51,58,50,10-11-2025
+S1167,Gokul Iyer,Male,ECE,C,,20.5,Yes,Postgraduate,None,73,76,75,72,76,09-11-2025
+S1168,Dinesh Murugan,Male,IT,C,80.8,10.5,Yes,High School,Music,53,60,66,72,61,06-11-2025
+S1169,Kavya Kumar,Female,IT,C,76,11.8,Yes,High School,None,65,86,62,63,65,13-11-2025
+S1170,Rahul Devi,Male,ECE,B,69.1,9.9,Yes,Graduate,Sports,42,62,50,50,68,06-11-2025
+S1171,Sanjay Kumar,Male,IT,B,80.1,10.7,Yes,Graduate,Coding Club,54,54,41,48,69,07-11-2025
+S1172,Keerthi Pillai,Female,CS,C,74,18,Yes,Postgraduate,None,65,60,54,73,70,14-11-2025
+S1173,Sowmya Kumar,Female,CS,B,100,14.4,Yes,High School,NSS,76,83,66,86,73,07-11-2025
+S1174,Arun Babu,Male,CS,B,,14.4,Yes,Graduate,Sports,67,60,40,72,67,10-11-2025
+S1175,Kavya Raj,Female,ECE,A,72.4,8.9,Yes,Postgraduate,None,63,65,44,49,59,14-11-2025
+S1176,Priya Devi,Female,IT,B,100,15.1,Yes,High School,Sports,83,70,72,64,83,12-11-2025
+S1177,Keerthi Sundaram,Female,Mechanical,C,67.7,8.6,Yes,High School,None,48,47,36,48,49,12-11-2025
+S1178,Manoj Devi,Male,CS,B,95.7,16.5,No,Primary,Music,65,78,57,68,64,11-11-2025
+S1179,Deepa Iyer,Female,CS,A,77.3,6.6,No,Graduate,Coding Club,37,49,52,52,46,10-11-2025
+S1180,Priya Raj,Female,IT,C,85.2,,Yes,High School,Music,60,75,86,66,58,12-11-2025
+S1181,Meena Sundaram,Female,CS,A,76.6,8.7,Yes,High School,Music,53,66,52,54,,06-11-2025
+S1182,Praveen Nathan,Male,ECE,A,72.7,8.4,No,High School,None,50,56,59,46,52,10-11-2025
+S1183,Dinesh Pillai,Male,CS,C,84.9,15.3,No,Graduate,None,65,59,81,68,84,13-11-2025
+S1184,Naveen Raman,male,IT,C,85,20.1,Yes,Graduate,Music,75,66,79,60,74,03-11-2025
+S1185,Harish Babu,Male,IT,B,52.7,6.7,No,Graduate,Sports,38,44,26,35,35,05-11-2025
+S1186,Dinesh Babu,Male,IT,B,86.4,17.6,Yes,High School,None,56,82,77,64,77,10-11-2025
+S1187,Anitha Babu,Female,IT,C,73.4,6.2,Yes,Graduate,None,41,46,38,58,61,12-11-2025
+S1188,Dinesh Selvam,Male,IT,A,77.7,16.3,Yes,High School,Sports,70,75,72,60,62,09-11-2025
+S1189,Harish Murugan,Male,CS,C,76.2,17.4,Yes,High School,NSS,48,53,67,62,72,06-11-2025
+S1190,Priya Murugan,Female,IT,C,82,12.8,Yes,High School,None,68,39,64,60,55,06-11-2025
+S1191,Praveen Nathan,Male,IT,A,100,15.2,Yes,High School,NSS,81,68,69,72,51,07-11-2025
+S1192,Priya Kumar,Female,ECE,A,81.9,19.2,Yes,Postgraduate,Coding Club,56,69,2,68,60,09-11-2025
+S1193,Suresh Raman,,ECE,A,77.7,4,Yes,High School,None,45,53,34,36,50,14-11-2025
+S1194,Harish Sundaram,Male,ECE,B,69.9,7,Yes,Postgraduate,None,66,45,73,40,49,10-11-2025
+S1195,Deepa Raj,Female,ECE,B,66,20.8,No,High School,NSS,60,75,44,61,61,10-11-2025
+S1196,Dinesh Raman,Male,ECE,A,85.2,8.6,No,High School,Coding Club,53,61,49,63,71,14-11-2025
+S1197,Keerthi Devi,Female,ECE,B,93.5,13,No,Graduate,None,61,66,74,75,61,13-11-2025
+S1198,Naveen Babu,Male,CS,B,71.9,8,No,Postgraduate,Sports,56,59,30,44,50,03-11-2025
+S1199,Gokul Krishnan,Male,CS,B,86.7,18.4,Yes,High School,None,82,84,66,59,69,14-11-2025
+S1200,Suresh Babu,male,CS,B,,3.2,Yes,Postgraduate,Sports,36,59,49,43,48,13-11-2025
+S1201,Nandhini Murugan,Female,IT,A,79.7,11.3,Yes,Postgraduate,NSS,50,60,44,56,79,08-11-2025
+S1202,Deepa Sundaram,Female,Mechanical,C,83.1,24,Yes,Graduate,Coding Club,86,78,71,74,85,05-11-2025
+S1203,Rahul Pillai,Male,ECE,C,80.5,,Yes,Primary,None,68,,80,77,73,06-11-2025
+S1204,Karthik Kumar,Male,Mechanical,B,67.7,9.7,Yes,Graduate,Music,38,47,49,51,71,12-11-2025
+S1205,Naveen Kumar,Male,IT,C,85.9,17.4,Yes,Graduate,None,67,77,50,79,85,10-11-2025
+S1206,Lakshmi Devi,Female,Commerce,C,81.9,9.1,Yes,Primary,Sports,52,60,52,63,,11-11-2025
+S1207,Anitha Pillai,Female,Mechanical,B,77.3,15.6,Yes,High School,None,61,57,78,58,53,07-11-2025
+S1208,Praveen Murugan,Male,Mechanical,C,81.7,21.1,Yes,Primary,None,53,79,71,69,76,14-11-2025
+S1209,Naveen Iyer,,Commerce,C,84.5,10.6,Yes,High School,None,32,53,58,62,79,11-11-2025
+S1210,Deepa Babu,Female,Commerce,A,90.1,10.6,Yes,Primary,Sports,57,45,52,61,73,10-11-2025
+S1211,Anitha Raj,Female,Mechanical,B,89.1,20.4,Yes,Graduate,Sports,78,73,79,89,74,12-11-2025
+S1212,Anitha Raj,Female,IT,A,71.9,15.6,Yes,High School,Music,56,70,44,55,61,09-11-2025
+S1213,Anitha Raj,Female,CS,A,96.7,12,Yes,High School,None,63,71,64,65,54,13-11-2025
+S1214,Harish Devi,Male,Mechanical,C,90.7,8.8,Yes,Graduate,None,69,36,99,59,74,13-11-2025
+S1215,Nandhini Devi,Female,ECE,B,66,14.3,Yes,Graduate,NSS,57,77,63,62,60,04-11-2025
+S1216,Gokul Raman,Male,Mechanical,B,,17.6,Yes,Graduate,None,75,73,55,71,67,04-11-2025
+S1217,Arun Selvam,Male,IT,B,67.6,12.1,Yes,High School,Coding Club,47,73,56,52,71,05-11-2025
+S1218,Deepa Iyer,Female,CS,C,67.6,10.1,Yes,Postgraduate,Sports,54,65,41,55,64,05-11-2025
+S1219,Dinesh Nathan,Male,Mechanical,B,75.6,13.1,Yes,Primary,None,61,63,53,68,61,08-11-2025
+S1220,Suresh Babu,Male,CS,B,79.8,8.9,Yes,High School,None,54,57,59,55,57,04-11-2025
+S1221,Deepa Nathan,Female,CS,A,85.2,14.2,Yes,High School,Coding Club,49,55,63,65,76,06-11-2025
+S1222,Rahul Pillai,Male,CS,A,86.9,9.2,Yes,Primary,Music,52,41,60,62,74,13-11-2025
+S1223,Rahul Pillai,Male,CS,A,73.2,20.3,Yes,High School,Sports,69,78,62,63,87,06-11-2025
+S1224,Kavya Devi,Female,CS,B,67.5,75,Yes,Graduate,None,45,53,56,66,74,06-11-2025
+S1225,Vignesh Iyer,Male,CS,C,,3.5,Yes,Graduate,Coding Club,36,69,36,48,49,07-11-2025
+S1226,Keerthi Sundaram,Female,CS,C,94.8,16.8,Yes,Postgraduate,NSS,66,,61,70,78,03-11-2025
+S1227,Priya Raj,Female,Commerce,B,83.9,11.7,No,Graduate,Coding Club,45,80,47,69,60,12-11-2025
+S1228,Priya Murugan,Female,CS,B,84.6,21.6,Yes,Primary,Sports,81,89,68,56,80,09-11-2025
+S1229,Dinesh Kumar,Male,CS,C,83.5,10.9,Yes,Postgraduate,None,55,50,53,74,48,07-11-2025
+S1230,Meena Devi,Female,CS,C,77.5,19.6,Yes,High School,None,77,77,71,80,74,12-11-2025
+S1231,Dinesh Nathan,Male,Commerce,C,100,16.4,Yes,Primary,Sports,83,73,53,71,82,07-11-2025
+S1232,Sanjay Kumar,Male,CS,C,88.4,12.1,No,Graduate,None,52,69,38,60,60,12-11-2025
+S1233,Suresh Raman,Male,CS,B,77.6,10,Yes,Graduate,None,48,59,57,52,52,13-11-2025
+S1234,Anitha Devi,Female,IT,C,82.9,14.2,Yes,High School,Music,68,69,64,61,75,08-11-2025
+S1235,Keerthi Babu,Female,Commerce,C,64.4,7.7,Yes,Primary,Sports,44,53,34,27,55,04-11-2025
+S1236,Janani Krishnan,Female,Mechanical,A,75.8,10,Yes,Graduate,None,34,58,53,54,51,03-11-2025
+S1237,Harish Babu,Male,CS,A,79.9,16.1,No,Primary,Coding Club,64,58,72,66,52,09-11-2025
+S1238,Karthik Nathan,Male,CS,B,84.9,6.2,Yes,High School,Coding Club,57,46,45,51,47,07-11-2025
+S1239,Deepa Pillai,Female,IT,C,94.4,17.8,Yes,Graduate,None,66,79,78,69,68,12-11-2025
+S1240,Manoj Murugan,Male,Mechanical,B,64.7,19.4,No,High School,Sports,64,56,60,56,63,12-11-2025
+S1241,Manoj Sundaram,male,Mechanical,B,85,13.5,Yes,High School,None,66,69,62,61,57,03-11-2025
+S1242,Janani Sundaram,Female,IT,B,92.6,16.5,Yes,High School,None,58,71,55,84,74,11-11-2025
+S1243,Lakshmi Kumar,Female,CS,A,60.4,8.3,Yes,Graduate,Music,34,47,41,39,63,03-11-2025
+S1244,Rahul Sundaram,Male,Commerce,B,58.1,11.1,Yes,Primary,Sports,54,61,33,65,59,10-11-2025
+S1245,Lakshmi Devi,Female,Mechanical,B,59.3,12.6,Yes,Primary,NSS,60,53,57,51,57,05-11-2025
+S1246,Naveen Sundaram,Male,IT,B,100,15.4,Yes,High School,Coding Club,78,71,87,80,75,07-11-2025
+S1247,Nandhini Murugan,Female,CS,C,84.1,2.4,Yes,High School,Music,45,56,33,44,54,04-11-2025
+S1248,Priya Selvam,Female,IT,B,68.9,13.8,Yes,Graduate,NSS,46,64,36,62,54,11-11-2025
+S1249,Divya Kumar,Female,Mechanical,B,74,14.3,Yes,Postgraduate,None,64,67,50,66,57,12-11-2025
+S1250,Janani Nathan,Female,IT,A,71.1,8.4,No,Primary,Coding Club,23,50,49,38,40,07-11-2025
+S1251,Vignesh Murugan,Male,ECE,B,,3.3,Yes,Graduate,None,45,64,25,43,32,05-11-2025
+S1252,Vignesh Selvam,male,ECE,A,74.2,16.8,Yes,Postgraduate,Coding Club,68,59,52,64,47,04-11-2025
+S1253,Dinesh Raman,Male,CS,B,89.1,5.6,No,Primary,None,35,48,35,42,42,10-11-2025
+S1254,Vignesh Murugan,Male,Commerce,A,85.3,7.9,Yes,High School,Coding Club,45,60,53,65,53,04-11-2025
+S1255,Vignesh Raj,Male,Mechanical,C,61.6,16.8,Yes,Graduate,None,65,54,56,49,59,11-11-2025
+S1256,Anitha Babu,Female,IT,B,77.4,11.7,Yes,,Sports,64,55,47,58,54,08-11-2025
+S1257,Gokul Raman,Male,ECE,A,78.3,10.9,Yes,,Sports,,52,47,80,63,12-11-2025
+S1258,Kavya Raj,Female,IT,B,75.6,15.2,Yes,Graduate,Sports,53,56,67,61,64,14-11-2025
+S1259,Meena Murugan,Female,IT,A,85.9,12.4,Yes,Postgraduate,None,62,67,63,68,60,05-11-2025
+S1260,Deepa Raj,Female,Mechanical,B,86.7,5.9,Yes,Graduate,None,44,66,36,61,52,10-11-2025
+S1261,Swetha Pillai,Female,IT,B,100,13.3,Yes,Primary,NSS,62,63,80,72,67,08-11-2025
+S1262,Janani Krishnan,Female,IT,C,65,16.5,Yes,Postgraduate,None,71,71,40,52,65,03-11-2025
+S1263,Swetha Iyer,Female,IT,C,85.9,20.6,Yes,Graduate,None,,87,64,66,94,06-11-2025
+S1264,Suresh Selvam,Male,ECE,A,72.7,18.9,Yes,High School,None,72,72,75,62,71,11-11-2025
+S1265,Nandhini Murugan,Female,CS,B,83.9,13.2,Yes,Postgraduate,Sports,46,57,39,52,56,13-11-2025
+S1266,Sanjay Selvam,,IT,A,84.8,15.9,Yes,Graduate,None,85,78,65,68,73,10-11-2025
+S1267,Sowmya Pillai,Female,IT,A,82.6,13.7,Yes,High School,None,54,69,48,67,68,09-11-2025
+S1268,Dinesh Pillai,Male,IT,A,82.3,19.6,Yes,Graduate,NSS,71,68,58,76,75,07-11-2025
+S1269,Dinesh Krishnan,Male,CS,B,64.7,11.9,Yes,Graduate,Coding Club,41,72,53,71,56,09-11-2025
+S1270,Dinesh Raj,Male,Commerce,A,93.3,85,Yes,Postgraduate,Coding Club,59,88,72,61,75,08-11-2025
+S1271,Meena Pillai,,IT,C,76.1,6.1,No,Graduate,Coding Club,38,51,49,51,62,05-11-2025
+S1272,Suresh Devi,Male,IT,C,80.1,14.6,No,High School,None,60,71,69,64,65,13-11-2025
+S1273,Karthik Nathan,Male,ECE,C,72.4,21.4,Yes,Primary,Coding Club,88,77,55,72,74,12-11-2025
+S1274,Sanjay Selvam,Male,Mechanical,A,92.8,10.5,Yes,High School,None,56,71,70,22,69,08-11-2025
+S1275,Nandhini Iyer,Female,CS,B,74.4,13.8,Yes,Graduate,None,53,66,60,55,62,06-11-2025
+S1276,Harish Devi,Male,IT,B,81.1,7.6,Yes,Graduate,None,37,54,63,62,61,11-11-2025
+S1277,Sanjay Raman,Male,IT,A,61.8,11.1,No,Primary,Sports,55,44,39,50,61,09-11-2025
+S1278,Swetha Krishnan,Female,IT,A,63.4,19.1,Yes,High School,None,58,70,74,68,74,12-11-2025
+S1279,Priya Raj,Female,IT,B,62.1,7.3,Yes,Postgraduate,Coding Club,43,49,40,62,56,13-11-2025
+S1280,Janani Krishnan,Female,Commerce,A,67.7,16.8,Yes,Primary,Coding Club,51,71,36,62,73,05-11-2025
+S1281,Janani Pillai,Female,Mechanical,C,67.9,9.3,Yes,Primary,Coding Club,50,40,43,46,56,09-11-2025
+S1282,Dinesh Kumar,Male,Mechanical,A,95.7,7,Yes,High School,None,55,54,36,45,59,11-11-2025
+S1283,Dinesh Iyer,Male,CS,C,85,12.7,Yes,Graduate,None,72,69,54,68,68,13-11-2025
+S1284,Divya Pillai,Female,CS,B,74.6,12,Yes,Graduate,None,50,64,51,59,52,05-11-2025
+S1285,Manoj Sundaram,Male,Commerce,B,81.7,19.9,Yes,Graduate,None,,80,80,74,65,13-11-2025
+S1286,Gokul Devi,Male,CS,C,72.3,11.8,Yes,High School,NSS,56,45,46,67,69,04-11-2025
+S1287,Anitha Selvam,Female,CS,B,82.5,14.5,Yes,High School,NSS,58,54,59,76,69,07-11-2025
+S1288,Nandhini Raj,Female,ECE,C,88.7,12.7,No,Graduate,Coding Club,56,60,59,64,60,07-11-2025
+S1289,Karthik Sundaram,Male,ECE,B,90.8,15.5,Yes,High School,Coding Club,63,79,63,72,70,03-11-2025
+S1290,Arun Nathan,Male,CS,B,86.9,6.9,Yes,High School,None,54,58,52,58,60,08-11-2025
+S1291,Deepa Raj,Female,CS,B,70.4,,Yes,High School,None,39,53,52,81,63,12-11-2025
+S1292,Deepa Kumar,Female,CS,A,84,8.7,Yes,High School,Coding Club,56,55,51,40,59,06-11-2025
+S1293,Priya Pillai,Female,IT,A,71.7,14.6,Yes,,Coding Club,64,63,41,62,72,13-11-2025
+S1294,Divya Kumar,Female,IT,C,71.9,10.9,Yes,Graduate,Coding Club,48,52,45,53,58,04-11-2025
+S1295,Nandhini Raj,Female,CS,A,92.3,19.5,Yes,Graduate,NSS,83,86,63,75,79,10-11-2025
+S1296,Nandhini Babu,Female,CS,B,86.3,12.4,Yes,Graduate,None,77,60,69,72,63,10-11-2025
+S1297,Suresh Selvam,Male,IT,A,73.7,11.2,Yes,High School,None,55,60,56,77,55,06-11-2025
+S1298,Sowmya Selvam,Female,Mechanical,B,68,6.1,Yes,Graduate,Coding Club,,45,54,51,48,04-11-2025
+S1299,Naveen Raman,Male,IT,B,78.5,23.5,Yes,High School,Sports,65,87,61,75,60,04-11-2025
+S1300,Meena Kumar,Female,CS,B,58.1,18.4,No,High School,None,56,58,69,56,71,09-11-2025
+S1301,Sanjay Pillai,Male,CS,B,83.6,18.8,Yes,Graduate,None,59,50,77,77,,13-11-2025
+S1302,Harish Krishnan,Male,Mechanical,B,94.2,18,Yes,Graduate,Music,61,76,77,79,74,12-11-2025
+S1303,Priya Murugan,Female,Commerce,A,73,23.6,Yes,Graduate,Sports,76,72,73,60,68,08-11-2025
+S1304,Sanjay Sundaram,Male,Mechanical,B,65,14.9,Yes,Graduate,Music,77,59,45,51,68,06-11-2025
+S1305,Karthik Raman,Male,IT,B,75.7,5.3,No,High School,None,29,32,38,47,50,08-11-2025
+S1306,Sanjay Nathan,Male,CS,A,87.9,11.1,Yes,High School,Sports,58,69,51,61,62,03-11-2025
+S1307,Praveen Raj,Male,Commerce,A,71.7,17.8,Yes,Primary,None,72,66,68,61,61,13-11-2025
+S1308,Suresh Babu,Male,IT,A,81.7,12.1,Yes,Postgraduate,Coding Club,56,78,54,57,53,04-11-2025
+S1309,Nandhini Devi,Female,IT,B,73.9,,Yes,Graduate,Sports,54,62,73,79,72,10-11-2025
+S1310,Anitha Selvam,Female,IT,B,91.1,8,No,Graduate,Coding Club,56,71,46,71,46,10-11-2025
+S1311,Anitha Devi,Female,CS,A,82.5,7.1,Yes,High School,Sports,63,63,38,53,64,08-11-2025
+S1312,Vignesh Nathan,Male,IT,B,51,13.1,No,High School,Coding Club,37,48,51,41,48,06-11-2025
+S1313,Harish Babu,Male,CS,C,81.4,8.9,Yes,High School,NSS,48,58,61,70,58,11-11-2025
+S1314,Deepa Pillai,Female,ECE,B,68.6,12.8,No,High School,None,55,47,53,42,46,11-11-2025
+S1315,Manoj Raman,Male,CS,B,91.3,19.8,Yes,Primary,Music,73,75,77,80,74,13-11-2025
+S1316,Lakshmi Iyer,Female,IT,B,67.8,16,Yes,Postgraduate,Music,61,63,44,61,71,13-11-2025
+S1317,Rahul Sundaram,Male,IT,B,88.6,19.5,Yes,High School,Coding Club,66,68,72,68,93,08-11-2025
+S1318,Nandhini Raman,Female,Commerce,C,80.4,12.2,Yes,Primary,Sports,50,57,55,43,56,03-11-2025
+S1319,Rahul Iyer,Male,CS,C,85.7,-4,Yes,High School,NSS,67,65,67,73,83,07-11-2025
+S1320,Sanjay Murugan,Male,CS,C,88,18.9,Yes,High School,None,75,79,72,80,69,10-11-2025
+S1321,Manoj Krishnan,Male,CS,B,100,6.5,Yes,High School,Sports,57,68,48,64,77,08-11-2025
+S1322,Priya Raj,Female,Commerce,B,83.9,11.7,No,Graduate,Coding Club,45,80,47,69,60,12-11-2025
+S1323,Gokul Pillai,Male,CS,C,69.8,12.7,No,High School,NSS,58,44,29,61,,06-11-2025
+S1324,Harish Nathan,male,CS,B,100,5,Yes,Primary,Sports,54,49,50,47,57,08-11-2025
+S1325,Kavya Murugan,Female,CS,C,80.9,13.9,No,High School,Sports,60,,51,51,51,14-11-2025
+S1326,Dinesh Kumar,Male,Mechanical,A,88,17.8,Yes,Postgraduate,NSS,62,64,68,94,91,12-11-2025
+S1327,Dinesh Murugan,Male,CS,B,66.9,16.3,Yes,High School,Music,53,54,53,40,65,08-11-2025
+S1328,Gokul Nathan,Male,CS,B,83,14.2,Yes,Graduate,None,60,86,59,68,60,10-11-2025
+S1329,Gokul Kumar,Male,CS,B,80.5,7.8,Yes,Primary,None,53,48,41,35,43,13-11-2025
+S1330,Arun Krishnan,Male,Mechanical,A,73.3,15.3,Yes,Graduate,Sports,39,71,71,75,64,07-11-2025
+S1331,Dinesh Nathan,Male,Mechanical,A,80.4,14,Yes,Graduate,Music,56,72,39,65,66,06-11-2025
+S1332,Meena Sundaram,Female,IT,B,55,10.5,Yes,High School,Coding Club,40,50,56,46,48,09-11-2025
+S1333,Gokul Iyer,Male,IT,B,73.7,10.4,No,High School,Coding Club,46,52,35,59,64,08-11-2025
+S1334,Nandhini Krishnan,FEMALE,ECE,C,,3.1,Yes,Postgraduate,None,55,61,54,45,58,11-11-2025
+S1335,Suresh Kumar,Male,Mechanical,B,,25.3,No,Primary,Sports,73,84,80,83,78,03-11-2025
+S1336,Swetha Krishnan,Female,ECE,B,78.9,13.1,No,Graduate,Music,49,55,57,65,66,06-11-2025
+S1337,Divya Raj,Female,CS,A,58.8,11.3,Yes,Primary,Music,60,53,29,61,62,09-11-2025
+S1338,Gokul Devi,Male,Mechanical,A,85.6,10.9,Yes,Primary,Music,65,61,49,72,51,06-11-2025
+S1339,Deepa Raj,Female,CS,C,96.2,2.7,No,Primary,Sports,46,58,35,41,42,14-11-2025
+S1340,Dinesh Raj,Male,CS,B,80.7,6.7,Yes,High School,Sports,61,45,36,55,60,05-11-2025
+S1341,Praveen Krishnan,Male,Mechanical,A,97.5,21.8,Yes,Primary,NSS,82,89,94,93,78,09-11-2025
+S1342,Meena Babu,Female,ECE,A,74.3,11.7,Yes,High School,NSS,53,76,62,51,60,10-11-2025
+S1343,Sowmya Selvam,Female,Mechanical,C,82.7,,Yes,High School,NSS,65,51,75,65,88,10-11-2025
+S1344,Nandhini Babu,Female,IT,A,61,14,Yes,Postgraduate,None,44,,52,73,58,03-11-2025
+S1345,Manoj Raj,Male,CS,A,86.7,6.2,Yes,Graduate,NSS,55,67,33,38,62,10-11-2025
+S1346,Meena Babu,Female,CS,A,78.3,18.2,Yes,Graduate,None,74,69,60,57,72,07-11-2025
+S1347,Suresh Devi,Male,CS,C,80.9,13.7,Yes,Primary,None,57,67,45,66,78,07-11-2025
+S1348,Janani Nathan,Female,CS,A,86.2,17.4,Yes,Primary,None,61,73,57,62,66,07-11-2025
+S1349,Sowmya Raj,Female,ECE,B,,8.1,No,Postgraduate,None,66,59,58,56,50,05-11-2025
+S1350,Praveen Raj,Male,Mechanical,B,85.3,5.1,Yes,Primary,Music,39,45,100,52,53,10-11-2025
+S1351,Karthik Devi,Male,IT,A,76.6,16.5,Yes,Graduate,None,79,73,59,69,83,03-11-2025
+S1352,Lakshmi Pillai,Female,Mechanical,B,79.9,14,Yes,High School,Sports,58,80,50,64,65,10-11-2025
+S1353,Divya Babu,Female,Mechanical,A,75.5,20.8,Yes,High School,Sports,68,76,76,61,81,06-11-2025
+S1354,Priya Raj,Female,CS,C,82.5,15.6,Yes,Postgraduate,Music,73,66,51,69,63,14-11-2025
+S1355,Karthik Murugan,Male,CS,A,68.6,18.4,Yes,High School,Music,76,59,63,67,67,10-11-2025
+S1356,Deepa Babu,Female,CS,C,62.8,14.3,Yes,Graduate,Sports,65,59,76,67,56,14-11-2025
+S1357,Arun Murugan,Male,ECE,B,74.3,16.2,Yes,High School,Music,56,69,62,86,85,07-11-2025
+S1358,Nandhini Devi,Female,Mechanical,A,83.4,11.7,Yes,Graduate,None,55,51,50,61,77,10-11-2025
+S1359,Arun Kumar,Male,IT,C,76.4,25.9,No,High School,NSS,65,81,69,83,89,07-11-2025
+S1360,Meena Sundaram,Female,ECE,C,86.6,10.7,Yes,High School,Coding Club,55,57,60,46,70,08-11-2025
+S1361,Harish Babu,Male,ECE,C,74.7,15.5,Yes,High School,Coding Club,54,57,51,58,64,08-11-2025
+S1362,Gokul Nathan,Male,IT,C,77.9,90,Yes,High School,Sports,62,60,70,57,76,03-11-2025
+S1363,Karthik Raman,Male,IT,C,75.5,15.1,Yes,Graduate,Sports,71,50,64,63,77,13-11-2025
+S1364,Naveen Devi,Male,Mechanical,B,86.9,15.2,Yes,Postgraduate,Coding Club,66,69,60,75,75,03-11-2025
+S1365,Gokul Raman,Male,Mechanical,B,84.4,19.2,Yes,High School,None,96,63,70,75,84,08-11-2025
+S1366,Rahul Selvam,Male,CS,C,74.9,10.2,No,Graduate,Coding Club,48,50,36,58,46,09-11-2025
+S1367,Deepa Babu,Female,CS,A,90.7,12,Yes,Postgraduate,Sports,52,58,50,74,67,03-11-2025
+S1368,Naveen Kumar,Male,Mechanical,B,79.1,12.5,No,Graduate,Coding Club,53,61,51,64,75,09-11-2025
+S1369,Nandhini Babu,Female,IT,B,88.1,10.4,Yes,,None,60,77,54,61,69,09-11-2025
+S1370,Anitha Babu,Female,CS,B,78.7,7.7,Yes,Primary,None,46,,30,52,54,14-11-2025
+S1371,Anitha Devi,Female,IT,A,77.7,14.1,Yes,,None,53,74,69,72,57,07-11-2025
+S1372,Deepa Murugan,Female,IT,C,73.9,9.5,Yes,Graduate,None,35,55,53,65,52,10-11-2025
+S1373,Lakshmi Pillai,Female,CS,C,63.5,12,Yes,Graduate,None,38,55,44,46,56,06-11-2025
+S1374,Dinesh Kumar,Male,ECE,C,86.9,22.5,Yes,High School,Sports,73,62,68,66,71,06-11-2025
+S1375,Arun Sundaram,Male,ECE,A,,,No,Primary,None,65,67,52,72,81,10-11-2025
+S1376,Janani Raman,Female,CS,B,61.3,5.4,Yes,Graduate,None,29,35,21,60,49,08-11-2025
+S1377,Lakshmi Krishnan,Female,IT,A,68.8,19.6,Yes,High School,Coding Club,,59,69,81,73,13-11-2025
+S1378,Dinesh Iyer,Male,Commerce,B,78,7.2,No,Graduate,Music,26,61,37,42,46,06-11-2025
+S1379,Harish Kumar,Male,CS,B,73.6,6.9,Yes,Graduate,Sports,36,51,51,35,57,07-11-2025
+S1380,Manoj Babu,Male,ECE,A,77.6,28,No,Postgraduate,Sports,84,81,60,81,92,03-11-2025
+S1381,Gokul Pillai,Male,Commerce,C,88.8,7.4,Yes,Graduate,Coding Club,50,63,48,57,46,09-11-2025
+S1382,Divya Kumar,Female,CS,C,70,10.7,Yes,Postgraduate,Sports,43,58,32,56,50,07-11-2025
+S1383,Meena Devi,Female,IT,B,92,11.1,Yes,High School,Sports,60,66,60,58,59,05-11-2025
+S1384,Karthik Iyer,Male,CS,B,94.6,17.2,Yes,,None,60,78,88,70,90,03-11-2025
+S1385,Harish Selvam,male,IT,C,81.7,10.9,No,Graduate,None,52,63,61,49,57,12-11-2025
+S1386,Praveen Iyer,Male,IT,A,88.9,16.3,No,High School,NSS,70,73,57,71,62,07-11-2025
+S1387,Sanjay Kumar,Male,ECE,A,80.3,14.6,Yes,Graduate,Music,72,67,57,74,,03-11-2025
+S1388,Praveen Selvam,Male,Commerce,C,81,12.8,Yes,High School,Coding Club,51,64,41,68,45,03-11-2025
+S1389,Swetha Sundaram,Female,IT,A,84,5.1,Yes,Graduate,None,45,63,58,54,41,06-11-2025
+S1390,Dinesh Nathan,Male,IT,B,78.7,5.9,No,Graduate,Coding Club,45,40,46,56,33,06-11-2025
+S1391,Anitha Nathan,Female,Mechanical,B,51.1,4.9,Yes,Primary,NSS,30,32,42,31,31,09-11-2025
+S1392,Meena Babu,Female,IT,A,87.4,15,Yes,High School,Sports,68,70,61,66,71,10-11-2025
+S1393,Dinesh Sundaram,Male,IT,B,78.2,11.4,Yes,Graduate,NSS,48,51,46,65,53,11-11-2025
+S1394,Sanjay Raman,Male,Mechanical,A,87.9,18.5,Yes,Graduate,NSS,63,69,63,75,87,05-11-2025
+S1395,Anitha Devi,Female,Mechanical,B,86.1,17.6,Yes,Graduate,None,68,84,68,70,84,09-11-2025
+S1396,Divya Kumar,Female,IT,A,83.3,13.9,Yes,Primary,NSS,45,74,56,66,76,11-11-2025
+S1397,Gokul Krishnan,Male,IT,C,83,8.5,Yes,,NSS,60,55,28,66,65,04-11-2025
+S1398,Meena Kumar,Female,ECE,B,83.3,14,No,Graduate,Sports,63,70,47,76,62,14-11-2025
+S1399,Harish Devi,Male,CS,C,,22,No,High School,Sports,74,70,86,62,69,06-11-2025
+S1400,Nandhini Babu,Female,IT,A,77.9,11.3,Yes,Primary,Music,53,62,52,43,45,06-11-2025
+S1401,Sanjay Devi,Male,ECE,C,85.5,19.9,Yes,Postgraduate,None,70,60,73,79,67,14-11-2025
+S1402,Dinesh Krishnan,Male,IT,A,69.2,18.6,Yes,Graduate,Coding Club,48,68,49,62,74,07-11-2025
+S1403,Harish Sundaram,Male,CS,C,64.1,12.9,Yes,High School,None,43,58,46,62,,08-11-2025
+S1404,Rahul Babu,Male,ECE,C,52.5,8.1,Yes,High School,None,70,46,52,43,47,05-11-2025
+S1405,Keerthi Sundaram,Female,Mechanical,B,85.5,17.4,Yes,High School,Coding Club,69,80,97,53,67,05-11-2025
+S1406,Vignesh Devi,Male,ECE,A,75.5,17.7,Yes,Primary,Coding Club,58,72,62,73,72,14-11-2025
+S1407,Dinesh Devi,Male,IT,C,,15.4,Yes,Postgraduate,NSS,68,49,47,44,65,05-11-2025
+S1408,Arun Raj,Male,CS,C,80.8,9.6,Yes,Primary,Coding Club,49,43,55,66,55,13-11-2025
+S1409,Meena Iyer,Female,CS,C,76.6,14.7,Yes,Graduate,NSS,50,68,52,62,72,07-11-2025
+S1410,Arun Nathan,Male,Mechanical,C,85.7,11.4,Yes,High School,Coding Club,76,58,45,52,62,07-11-2025
+S1411,Kavya Selvam,Female,ECE,A,67.9,,Yes,Primary,None,68,42,74,59,77,03-11-2025
+S1412,Suresh Pillai,Male,Commerce,B,86.1,18.9,Yes,Graduate,NSS,60,71,62,76,75,11-11-2025
+S1413,Naveen Sundaram,Male,IT,C,91.7,19.4,Yes,Postgraduate,None,67,83,67,79,79,08-11-2025
+S1414,Rahul Pillai,Male,IT,A,86.8,5.2,Yes,Graduate,None,54,39,37,54,49,08-11-2025
+S1415,Rahul Krishnan,Male,Mechanical,B,88.7,15.2,Yes,Graduate,NSS,,53,66,69,73,11-11-2025
+S1416,Divya Krishnan,Female,CS,B,79.8,16.7,Yes,Graduate,None,53,68,65,76,64,08-11-2025
+S1417,Keerthi Selvam,Female,ECE,A,72.2,0.5,Yes,High School,Music,58,53,38,57,51,12-11-2025
+S1418,Lakshmi Babu,Female,IT,C,67.4,17.1,Yes,High School,Coding Club,64,63,70,59,62,14-11-2025
+S1419,Anitha Babu,Female,CS,C,75.5,9.3,No,High School,None,,51,44,54,55,10-11-2025
+S1420,Harish Sundaram,Male,CS,A,85.4,,Yes,Graduate,Music,62,53,43,51,57,14-11-2025
+S1421,Kavya Raman,Female,CS,A,60.5,8.2,No,Postgraduate,None,39,43,56,55,39,05-11-2025
+S1422,Kavya Devi,Female,CS,B,67.5,75,Yes,Graduate,None,45,53,56,66,74,06-11-2025
+S1423,Deepa Iyer,Female,Mechanical,B,65.6,10.4,Yes,Graduate,Sports,64,48,63,46,56,09-11-2025
+S1424,Harish Nathan,Male,IT,B,100,1.9,Yes,Graduate,Music,44,52,45,49,56,04-11-2025
+S1425,Swetha Nathan,Female,Commerce,A,46.4,15.5,Yes,High School,None,52,64,51,59,47,04-11-2025
+S1426,Manoj Sundaram,Male,IT,A,76.1,19.6,Yes,Primary,Sports,64,70,76,84,91,14-11-2025
+S1427,Priya Kumar,Female,ECE,C,75.8,14.7,Yes,Postgraduate,None,64,,62,66,,10-11-2025
+S1428,Gokul Pillai,Male,ECE,C,67.4,7.1,Yes,High School,Music,38,51,49,42,65,07-11-2025
+S1429,Dinesh Kumar,Male,IT,C,81.7,8.2,No,High School,None,36,50,58,55,60,03-11-2025
+S1430,Kavya Kumar,Female,Mechanical,A,83.5,15.6,Yes,Primary,NSS,58,64,67,72,59,10-11-2025
+S1431,Manoj Murugan,Male,IT,A,83.4,28.6,Yes,,None,80,,90,79,100,12-11-2025
+S1432,Kavya Babu,Female,CS,C,76,9.7,Yes,Primary,None,51,48,35,61,48,06-11-2025
+S1433,Praveen Pillai,Male,Mechanical,B,80.9,14.7,No,High School,Music,56,87,47,70,78,08-11-2025
+S1434,Gokul Pillai,Male,IT,C,58.6,9.4,Yes,Postgraduate,None,55,49,51,28,52,06-11-2025
+S1435,Rahul Sundaram,Male,CS,C,93.5,18.5,Yes,Primary,Sports,74,72,77,46,88,13-11-2025
+S1436,Lakshmi Devi,Female,ECE,B,94.9,24,Yes,High School,NSS,67,89,77,81,91,08-11-2025
+S1437,Manoj Krishnan,Male,CS,B,74.8,8.7,Yes,Primary,Sports,50,37,55,60,59,05-11-2025
+S1438,Divya Raman,Female,ECE,C,89.9,21.1,Yes,Graduate,Music,70,70,52,82,75,09-11-2025
+S1439,Karthik Raj,Male,Commerce,B,62.1,19.7,No,High School,Sports,54,63,55,50,70,12-11-2025
+S1440,Gokul Raj,Male,Commerce,B,70,20.1,Yes,High School,Coding Club,49,64,65,51,69,09-11-2025
+S1441,Praveen Sundaram,Male,Mechanical,A,,15.4,Yes,Graduate,None,70,71,58,93,73,10-11-2025
+S1442,Janani Sundaram,Female,Mechanical,C,84.8,17.2,Yes,High School,Sports,,74,56,58,75,08-11-2025
+S1443,Harish Raman,Male,Commerce,C,92.4,14,Yes,Graduate,None,47,57,77,77,66,13-11-2025
+S1444,Sowmya Selvam,Female,ECE,A,69.1,10.1,Yes,Postgraduate,None,39,43,47,54,53,04-11-2025
+S1445,Swetha Selvam,Female,CS,C,86.8,10.1,Yes,High School,NSS,42,46,45,45,58,07-11-2025
+S1446,Priya Pillai,Female,Mechanical,B,86.5,16.9,Yes,Graduate,Coding Club,67,74,65,83,76,03-11-2025
+S1447,Swetha Selvam,Female,Mechanical,C,100,12.4,Yes,High School,None,77,61,47,70,62,07-11-2025
+S1448,Janani Krishnan,Female,CS,B,97.7,17.3,Yes,High School,None,57,90,62,75,79,11-11-2025
+S1449,Anitha Raman,Female,CS,A,75.4,12.6,Yes,High School,None,87,56,25,42,65,04-11-2025
+S1450,Arun Raj,Male,Commerce,B,67.6,13.3,Yes,Graduate,NSS,57,63,63,63,47,11-11-2025
+S1451,Suresh Iyer,Male,Commerce,A,95.5,11.1,No,Postgraduate,NSS,51,63,65,66,62,05-11-2025
+S1452,Kavya Babu,Female,Commerce,A,59.8,16.1,Yes,Graduate,Music,68,62,59,56,60,08-11-2025
+S1453,Priya Murugan,,CS,A,93.2,20,Yes,High School,None,60,88,71,72,,07-11-2025
+S1454,Vignesh Nathan,Male,Mechanical,A,81.4,19.1,Yes,Primary,NSS,66,80,55,60,81,03-11-2025
+S1455,Manoj Babu,Male,ECE,C,,16.2,No,Graduate,Music,64,77,60,77,58,07-11-2025
+S1456,Deepa Sundaram,Female,IT,A,72,10.4,No,Postgraduate,Coding Club,54,48,33,50,45,13-11-2025
+S1457,Manoj Raj,Male,ECE,B,76.9,13.9,Yes,High School,Coding Club,60,67,41,51,60,10-11-2025
+S1458,Vignesh Raman,Male,IT,A,100,11.1,Yes,Graduate,Sports,47,66,50,73,64,14-11-2025
+S1459,Janani Pillai,Female,CS,C,71.3,15.4,Yes,High School,None,64,61,67,60,74,03-11-2025
+S1460,Harish Raman,Male,CS,B,99.2,13.4,Yes,Postgraduate,None,61,83,61,64,74,10-11-2025
+S1461,Nandhini Pillai,Female,CS,B,53.2,11.7,Yes,High School,Coding Club,32,,52,51,58,03-11-2025
+S1462,Harish Nathan,male,CS,B,100,5,Yes,Primary,Sports,54,49,50,47,57,08-11-2025
+S1463,Rahul Kumar,Male,Mechanical,B,70.4,6.5,Yes,High School,Sports,22,41,51,45,49,10-11-2025
+S1464,Meena Selvam,Female,Commerce,B,83.1,19.7,Yes,Graduate,Sports,54,89,60,80,82,07-11-2025
+S1465,Priya Kumar,Female,ECE,A,86.2,14.5,Yes,Postgraduate,Sports,76,70,60,67,58,10-11-2025
+S1466,Harish Iyer,Male,Mechanical,C,81.5,8.4,Yes,,NSS,52,67,50,45,49,03-11-2025
+S1467,Manoj Raj,Male,ECE,B,69.1,11.4,No,High School,None,51,61,47,54,62,03-11-2025
+S1468,Janani Nathan,Female,CS,C,71,16.7,No,High School,None,50,59,72,68,68,09-11-2025
+S1469,Karthik Pillai,Male,CS,C,82.6,18.8,Yes,High School,NSS,58,61,68,69,97,13-11-2025
+S1470,Gokul Sundaram,Male,CS,C,95.6,5.6,Yes,Postgraduate,Coding Club,54,60,51,46,55,11-11-2025
+S1471,Vignesh Krishnan,Male,ECE,B,80.8,14.4,Yes,High School,Music,54,74,58,65,68,07-11-2025
+S1472,Keerthi Sundaram,Female,Mechanical,A,71.3,15.6,Yes,Postgraduate,NSS,52,58,68,60,48,14-11-2025
+S1473,Swetha Iyer,Female,Mechanical,C,100,15.1,Yes,High School,None,66,68,69,77,85,12-11-2025
+S1474,Arun Krishnan,male,ECE,A,76.2,6.5,Yes,High School,None,46,40,62,46,70,11-11-2025
+S1475,Arun Murugan,Male,ECE,A,91.7,18.5,Yes,Primary,Music,74,79,66,78,93,06-11-2025
+S1476,Nandhini Pillai,Female,ECE,A,86.8,14.7,Yes,Primary,Sports,65,62,47,62,71,09-11-2025
+S1477,Sowmya Babu,Female,CS,A,86.9,4.2,Yes,High School,NSS,50,49,38,49,57,14-11-2025
+S1478,Keerthi Kumar,Female,CS,B,82.1,16.2,No,Primary,Coding Club,53,66,56,70,73,07-11-2025
+S1479,Sanjay Iyer,Male,ECE,B,53,11.2,Yes,High School,None,58,66,36,46,50,04-11-2025
+S1480,Deepa Selvam,Female,CS,C,80.8,5.2,No,High School,Sports,47,59,31,48,58,07-11-2025
+S1481,Nandhini Pillai,Female,ECE,B,89.7,12.4,Yes,Graduate,Music,70,74,46,62,67,03-11-2025
+S1482,Dinesh Devi,Male,Commerce,C,88.2,9.5,Yes,High School,None,65,66,45,46,56,09-11-2025
+S1483,Meena Selvam,Female,ECE,A,89.3,8.6,Yes,Graduate,NSS,36,82,73,62,62,11-11-2025
+S1484,Harish Kumar,Male,Mechanical,C,100,9.8,Yes,High School,Sports,49,63,58,66,63,08-11-2025
+S1485,Deepa Raj,Female,Commerce,B,77.5,7.2,Yes,Postgraduate,NSS,41,40,56,71,56,11-11-2025
+S1486,Keerthi Krishnan,Female,CS,A,72.7,8.4,Yes,High School,None,48,51,54,58,64,04-11-2025
+S1487,Gokul Raman,Male,CS,C,74.9,13.2,Yes,Graduate,Music,62,58,53,63,49,06-11-2025
+S1488,Keerthi Devi,Female,ECE,B,89.3,8.2,No,High School,None,,50,57,51,64,11-11-2025
+S1489,Manoj Raj,Male,CS,A,96.1,8,Yes,,Coding Club,48,55,43,41,48,10-11-2025
+S1490,Divya Murugan,Female,ECE,C,60.7,17.9,Yes,High School,None,59,49,66,53,65,04-11-2025
+S1491,Karthik Iyer,Male,ECE,C,,14.1,Yes,High School,Coding Club,63,80,69,61,77,11-11-2025
+S1492,Nandhini Raman,Female,CS,A,82.3,3.5,Yes,Graduate,NSS,51,42,31,36,55,08-11-2025
+S1493,Sanjay Iyer,Male,CS,C,75.2,17.1,Yes,Postgraduate,Coding Club,53,61,60,44,77,03-11-2025
+S1494,Meena Nathan,Female,CS,C,100,,Yes,High School,None,81,63,76,72,77,06-11-2025
+S1495,Harish Krishnan,Male,Mechanical,A,66.5,,No,Primary,Music,44,47,44,50,60,12-11-2025
+S1496,Divya Nathan,,ECE,A,84.5,11.7,No,High School,Sports,53,54,54,56,58,11-11-2025
+S1497,Janani Devi,Female,IT,C,64.4,7.3,Yes,Primary,None,43,57,34,30,42,07-11-2025
+S1498,Meena Pillai,Female,ECE,B,76,14.7,No,Postgraduate,Sports,,63,72,77,76,06-11-2025
+S1499,Naveen Babu,Male,ECE,B,73.3,17,No,,Coding Club,70,79,50,57,66,07-11-2025
+S1500,Kavya Babu,Female,IT,A,89.5,1.8,Yes,Graduate,Coding Club,45,48,52,51,63,04-11-2025
+S1501,Priya Murugan,Female,IT,C,84.4,15.4,Yes,Graduate,Music,62,72,80,52,77,12-11-2025
+S1502,Keerthi Raj,Female,CS,A,75.8,7.2,Yes,High School,NSS,48,59,49,55,63,07-11-2025
+S1503,Arun Krishnan,male,Mechanical,C,71.4,13.3,Yes,High School,Music,52,56,56,28,54,12-11-2025
+S1504,Sanjay Murugan,Male,ECE,B,82.9,18.4,Yes,Graduate,NSS,67,86,65,82,83,13-11-2025
+S1505,Suresh Nathan,Male,IT,C,93.5,16,Yes,Graduate,NSS,61,69,72,67,63,10-11-2025
+S1506,Sowmya Nathan,FEMALE,Mechanical,B,74.2,14.5,Yes,High School,None,61,72,49,68,75,04-11-2025
+S1507,Naveen Pillai,Male,IT,A,100,12.2,Yes,Graduate,Music,63,78,57,63,63,12-11-2025
+S1508,Naveen Raj,Male,CS,A,90.6,6.2,Yes,High School,Sports,49,54,43,63,61,06-11-2025
+S1509,Deepa Babu,Female,CS,C,70.8,12.9,Yes,High School,NSS,52,59,48,65,53,06-11-2025
+S1510,Sanjay Murugan,Male,CS,C,79.3,7.6,Yes,High School,Music,43,55,34,50,56,11-11-2025
+S1511,Meena Iyer,Female,CS,A,62.5,11.7,Yes,High School,None,45,55,47,66,49,14-11-2025
+S1512,Manoj Sundaram,Male,CS,C,70.1,15.7,Yes,High School,None,57,67,48,65,65,03-11-2025
+S1513,Lakshmi Krishnan,Female,CS,C,96.2,14.8,Yes,Primary,None,71,70,0,92,70,07-11-2025
+S1514,Rahul Raj,Male,CS,A,61.5,,Yes,Graduate,None,68,77,53,83,68,12-11-2025
+S1515,Arun Sundaram,Male,ECE,C,92.6,19.4,Yes,High School,None,73,92,75,77,69,09-11-2025
+S1516,Divya Iyer,Female,Commerce,B,80.6,17.2,Yes,Primary,NSS,80,57,67,84,61,07-11-2025
+S1517,Rahul Nathan,Male,CS,A,94,13.5,Yes,Graduate,Coding Club,70,86,56,62,68,08-11-2025
+S1518,Rahul Murugan,Male,CS,C,68.5,15,Yes,Primary,NSS,37,67,67,62,56,13-11-2025
+S1519,Priya Iyer,Female,IT,C,78.6,13.1,Yes,Postgraduate,None,60,64,53,44,66,03-11-2025
+S1520,Meena Murugan,,Commerce,C,79.3,11.1,Yes,Primary,NSS,36,52,35,60,41,10-11-2025
+S1521,Suresh Devi,Male,ECE,A,71,10.9,Yes,Graduate,NSS,47,62,47,66,61,12-11-2025
+S1522,Deepa Murugan,Female,IT,C,74.3,11.2,Yes,Primary,Sports,50,65,70,47,58,11-11-2025
+S1523,Deepa Iyer,Female,ECE,C,85.3,7,No,Graduate,Coding Club,42,56,38,44,70,09-11-2025
+S1524,Gokul Raman,Male,CS,C,74.9,13.2,Yes,Graduate,Music,62,58,53,63,49,06-11-2025
+S1525,Keerthi Devi,Female,CS,C,89.8,13.8,No,High School,Music,49,75,70,73,67,14-11-2025
+S1526,Rahul Iyer,Male,ECE,C,93.6,20.1,Yes,High School,Sports,70,81,75,76,83,06-11-2025
